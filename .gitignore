@@ -1,0 +1,39 @@
+# Visual Studio cache / user files
+.vs/
+.claude/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.db
+*.cache
+*.log
+*.tlog
+*.lastbuildstate
+*.idb
+*.ilk
+*.ipch
+*.pdb
+*.obj
+*.iobj
+*.ipdb
+*.pch
+*.res
+*.aps
+need*.txt
+
+crash*.txt
+
+# Build output folders
+/build/
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+**/Win32/
+**/ipch/
+
+# Executables
+*.exe
